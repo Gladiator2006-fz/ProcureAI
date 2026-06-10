@@ -1,0 +1,13 @@
+{
+  "name": "autonomous-procurement-agent",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter api dev\" \"pnpm --filter web dev\"",
+    "build": "pnpm --filter api build && pnpm --filter web build",
+    "lint": "pnpm --filter '*' lint"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
